@@ -1,0 +1,1 @@
+#Este programa utiliza la API de GraphHopper para indicar la distancia entre dos lugares, al ejecutar la aplicacion, debera de ingresar un modo de transporte deseado (Auto, Bici, a pie), luego debera de indicar una ubicacion inicial y un destino. La aplicacion se encargará de entregarle la distancia, el tiempo y las intrucciones necesarias para llegar a su lugar deseado#
